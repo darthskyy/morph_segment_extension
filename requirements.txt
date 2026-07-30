@@ -1,0 +1,5 @@
+scikit-learn
+sklearn-crfsuite
+python-Levenshtein
+datasets
+python-dotenv
